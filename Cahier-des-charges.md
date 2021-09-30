@@ -13,7 +13,7 @@ Ce document s'inscrit dans le cadre du projet Laravel et VueJS du cours de déve
 Le projet Laravel/VueJS consiste en la conception et la réalisation d'une application web se basant sur le framework [Laravel](https://laravel.com/) pour le backend et [VueJS](https://vuejs.org/) pour le frontend.
 
 ### TimeLife
-TimeLife est une web-app permettant à ses utilisateurs de partager et modifier entre eux des albums sous forme de timeline. Les utilisateurs ajouterons des photos qui seront automatiquement placés dans la timeline en fonction de leurs métadonnées EXIF. Si les images n'en possèdent pas, l'utilisateur pourra les ajouter manuellement pour chaque photos.
+TimeLife est une web-app permettant à ses utilisateurs de partager et modifier entre eux des albums sous forme de timeline. Les utilisateurs ajouterons des photos qui seront automatiquement placées dans la timeline en fonction de leurs métadonnées EXIF. Si les images n'en possèdent pas, l'utilisateur pourra les ajouter manuellement pour chaque photos.
 
 Chaque élément de la timeline peut être composée de :
 - Une photo
@@ -22,7 +22,7 @@ Chaque élément de la timeline peut être composée de :
 - Des coordonées GPS (Longitude-Latitude)
 
 Vues disponibles pour les albums photos :
-- Gallerie traditionelle
+- Galerie traditionelle
 - Timeline
 - Affichage sur carte geographique
 - Mode souvenir
@@ -35,23 +35,28 @@ Le projet est libre, chaque groupe peut choisir le thème de son choix qui respe
 - Le frontend doit être développé en VueJS
 
 ## Objectifs
-Ci-dessous les objectifs du projet dans leur ordre d'importance.
+Ci-dessous les objectifs du projet dans leur ordre d'importance :
 
 ### Principal
 
 - Création d'utilisateurs
 - Création d'albums
+    - Position des photos sur une carte (type OSM)
+    - Affichage Timeline
 - Extraction des données EXIF des photos
 - Conversion HTML<->Markdown pour les descriptions
-- Liens d'amitiés pour partager des albums
-- Ligne de vie de utilisateurs pour trouver dans un certain ordre ces albums
+- Partage et modification des albums par d'autres utilisateurs
+    - Lecture seule
+    - Lecture/Ecriture
 
 ### Secondaire
 
-- Gestion de commentaires sous un album / une photo / une vidéo
-- Une vue gallerie photo de la timeline contenant uniquement les images (comme un album standard)
+- Gestion de commentaires sous un album / une photo
+- Une vue galerie standard
 
 ### Tertiaire 
 
-- Mode souvenir (comme sur Facebook), petite notification de type : "c'était il y 2 ans"
-- Mode cadre, création d'un cadre photo en fusionnant plusieurs photos
+- Mode souvenir
+    - Notification de type : "c'était il y 2 ans" sur le page d'accueil
+- Mode cadre, affichage de photos à défilement automatique plein écran
+- Gestion des vidéos

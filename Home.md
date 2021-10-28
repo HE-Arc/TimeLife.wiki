@@ -9,3 +9,4 @@ Bienvenue sur le wiki de TimeLife
 ## Content
 
 - [Cahier des charges](Cahier-des-charges)
+- [Spécifications détaillées](Spécifications-détaillées)

@@ -1,5 +1,3 @@
-# TimeLife - Spécifications détaillées
-
 ## Page d'accueil
 
 Une fois connectée, l'utilisateur à accès à sa liste d'album qu'il a créé ainsi que la liste des albums où il possède une autorisateur de lecture.

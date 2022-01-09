@@ -41,10 +41,9 @@ Ci-dessous les objectifs du projet dans leur ordre d'importance :
 
 - Création d'utilisateurs
 - Création d'albums
-    - Position des photos sur une carte (type OSM)
-    - Affichage Timeline
 - Extraction des données EXIF des photos
-- Conversion HTML<->Markdown pour les descriptions
+- Affichage galerie standard
+- Affichage Timeline
 - Partage et modification des albums par d'autres utilisateurs
     - Lecture seule
     - Lecture/Ecriture
@@ -52,7 +51,9 @@ Ci-dessous les objectifs du projet dans leur ordre d'importance :
 ### Secondaire
 
 - Gestion de commentaires sous un album / une photo
-- Une vue galerie standard
+- Position des photos sur une carte (type OSM)
+- Conversion HTML<->Markdown pour les descriptions
+
 
 ### Tertiaire 
 
